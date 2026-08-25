@@ -8,17 +8,43 @@
   </head>
   <body>
     <header>
-      <h1>Mergington High School</h1>
-      <h2>Extracurricular Activities</h2>
+      <div class="school-brand">
+        <div class="mascot" role="img" aria-label="Mergington Mustang mascot">M</div>
+        <div>
+          <h1>Mergington High School</h1>
+          <h2>Extracurricular Activities</h2>
+        </div>
+      </div>
     </header>
 
     <main>
       <section id="activities-container">
         <h3>Available Activities</h3>
+        <div class="catalog-controls">
+          <div class="form-group">
+            <label for="activity-search">Search activities:</label>
+            <input type="search" id="activity-search" placeholder="Search by name or keyword" />
+          </div>
+          <div class="form-group">
+            <label for="category-filter">Category:</label>
+            <select id="category-filter">
+              <option value="all">All categories</option>
+              <option value="technical">Technical</option>
+              <option value="non-technical">Non-technical</option>
+              <option value="sports">Sports</option>
+              <option value="extracurricular">Extracurricular</option>
+            </select>
+          </div>
+          <label class="checkbox-label" for="upcoming-filter">
+            <input type="checkbox" id="upcoming-filter" /> Upcoming only
+          </label>
+        </div>
+        <p id="catalog-status" class="catalog-status" aria-live="polite"></p>
         <div id="activities-list">
           <!-- Activities will be loaded here -->
           <p>Loading activities...</p>
         </div>
+        <button id="load-more" class="secondary-button hidden" type="button">Load more</button>
       </section>
 
       <section id="signup-container">
