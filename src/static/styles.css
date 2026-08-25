@@ -57,6 +57,55 @@ section h3 {
   color: #1a237e;
 }
 
+.catalog-controls {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.catalog-controls .form-group {
+  margin-bottom: 0;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+}
+
+.checkbox-label input {
+  width: auto;
+}
+
+.catalog-status {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.activity-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.category-badge {
+  background-color: #e8eaf6;
+  color: #1a237e;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.secondary-button {
+  display: block;
+  margin: 10px auto 0;
+  background-color: #3949ab;
+}
+
 .activity-card {
   margin-bottom: 15px;
   padding: 15px;
